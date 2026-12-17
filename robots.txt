@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ssam-hub.co.kr/sitemap.xml
+Sitemap: https://ssam-hub.co.kr/sitemap-schools.xml
