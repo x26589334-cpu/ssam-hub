@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://ssam-hub.co.kr/sitemap.xml
 Sitemap: https://ssam-hub.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:4a96bfdb4703dad051f746409f224ca127c177741e38a4f2ea3028d5e41b0edb:NL+/hHI9BCi+CkEzk7qTug==
